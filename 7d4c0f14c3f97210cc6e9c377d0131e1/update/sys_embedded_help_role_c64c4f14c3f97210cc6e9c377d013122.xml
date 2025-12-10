@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1866938_excel.admin" name="x_1866938_excel.admin">064c4f14c3f97210cc6e9c377d01311f</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-10 02:22:01</sys_created_on>
+        <sys_id>c64c4f14c3f97210cc6e9c377d013122</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>064c4f14c3f97210cc6e9c377d01311f</sys_name>
+        <sys_package display_value="Excel管理アプリ" source="x_1866938_excel">7d4c0f14c3f97210cc6e9c377d0131e1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Excel管理アプリ">7d4c0f14c3f97210cc6e9c377d0131e1</sys_scope>
+        <sys_update_name>sys_embedded_help_role_c64c4f14c3f97210cc6e9c377d013122</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-10 02:22:01</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

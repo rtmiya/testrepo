@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="68cc8394c3f97210cc6e9c377d013157" label="Excel_control_app_table" max_length="40" name="x_1866938_excel_excel_control_app_table" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="40" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Item" max_length="40" name="item" type="string"/>
+        <element label="Number" max_length="40" name="number" type="integer"/>
+        <element label="Cost" max_length="40" name="cost" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number 2" max_length="40" name="number_2" type="string"/>
+    </element>
+</database>
